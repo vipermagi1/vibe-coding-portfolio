@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insu Park - Digital & Branding Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 overflow-x-hidden">
+    <!-- Background Shapes -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden">
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-green-400 rounded-full opacity-30 blur-3xl"></div>
+        <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-96 h-96 bg-red-400 rounded-full opacity-30 blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-blue-400 rounded-full opacity-30 blur-3xl"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="relative min-h-screen flex flex-col">
+        <!-- Header -->
+        <header class="relative z-10 px-8 py-6 md:px-12 md:py-8">
+            <div class="max-w-7xl mx-auto flex justify-between items-center">
+                <!-- Logo -->
+                <a href="#home" class="logo-link flex items-center gap-2 cursor-pointer" data-page="home">
+                    <h1 class="text-3xl md:text-4xl font-bold tracking-tight">Insu Park</h1>
+                    <svg class="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                    </svg>
+                </a>
+                
+                <!-- Tagline -->
+                <p class="hidden md:block text-sm text-gray-600 font-light">DIGITAL & BRANDING DESIGNER</p>
+                
+                <!-- Navigation -->
+                <nav class="flex flex-col items-end gap-1">
+                    <a href="#home" class="nav-link text-blue-600 font-medium" data-page="home">Home</a>
+                    <a href="#work" class="nav-link text-gray-800 hover:text-blue-600 transition-colors" data-page="work">Work</a>
+                    <a href="#about" class="nav-link text-gray-800 hover:text-blue-600 transition-colors" data-page="about">About</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="relative z-10 flex-1 px-8 md:px-12 py-12">
+            <div class="max-w-7xl mx-auto">
+                <div class="bg-white rounded-2xl shadow-xl p-8 md:p-16 lg:p-20 min-h-[600px] flex flex-col lg:flex-row items-center gap-12">
+                    <!-- Left Content -->
+                    <div class="flex-1 space-y-6">
+                        <h2 class="text-5xl md:text-6xl lg:text-7xl font-bold text-orange-500">Hello!</h2>
+                        <p class="text-xl md:text-2xl lg:text-3xl text-gray-700 leading-relaxed">
+                            I'm Insu Park,<br>
+                            a visual designer <span class="inline-block">👁️</span><br>
+                            specializing in<br>
+                            branding design &<br>
+                            UI/UX. <span class="inline-block">🖥️</span>
+                        </p>
+                    </div>
+
+                    <!-- Right Content - Abstract Shapes -->
+                    <div class="flex-1 flex items-center justify-center">
+                        <div class="relative w-full max-w-md h-96">
+                            <!-- Abstract Geometric Shapes -->
+                            <div class="absolute inset-0 flex items-center justify-center shapes-container">
+                                <!-- Red Circle -->
+                                <div class="shape shape-circle absolute w-32 h-32 bg-red-500 rounded-full z-10 transform -translate-x-16 -translate-y-8"></div>
+                                
+                                <!-- Green Square -->
+                                <div class="shape shape-square-1 absolute w-40 h-40 bg-green-500 z-20 transform translate-x-8 translate-y-12"></div>
+                                
+                                <!-- Red Square -->
+                                <div class="shape shape-square-2 absolute w-36 h-36 bg-red-500 z-30 transform translate-x-24 translate-y-12"></div>
+                                
+                                <!-- Blue Square -->
+                                <div class="shape shape-square-3 absolute w-32 h-32 bg-blue-500 z-40 transform translate-x-20 -translate-y-4"></div>
+                                
+                                <!-- Green Triangle -->
+                                <div class="shape shape-triangle absolute w-0 h-0 border-l-[60px] border-l-transparent border-r-[60px] border-r-transparent border-b-[100px] border-b-green-500 z-50 transform translate-x-20 -translate-y-16"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Work Section (Hidden by default) -->
+        <section id="work-section" class="hidden relative z-10 px-8 md:px-12 py-12">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-12">My Work</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Work items will be added here -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=600&fit=crop" alt="Branding Design Project" class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-xl font-semibold mb-2">Project 1</h3>
+                        <p class="text-gray-600">Branding Design</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&h=600&fit=crop" alt="UI/UX Design Project" class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-xl font-semibold mb-2">Project 2</h3>
+                        <p class="text-gray-600">UI/UX Design</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow">
+                        <img src="https://images.unsplash.com/photo-1558655146-364adaf1fcc9?w=800&h=600&fit=crop" alt="Digital Design Project" class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-xl font-semibold mb-2">Project 3</h3>
+                        <p class="text-gray-600">Digital Design</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section (Hidden by default) -->
+        <section id="about-section" class="hidden relative z-10 px-8 md:px-12 py-12">
+            <div class="max-w-7xl mx-auto">
+                <div class="bg-white rounded-2xl shadow-xl p-8 md:p-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-8">About Me</h2>
+                    <div class="prose prose-lg max-w-none">
+                        <p class="text-xl text-gray-700 leading-relaxed mb-6">
+                            I'm a passionate visual designer with expertise in branding design and UI/UX. 
+                            I love creating beautiful, functional designs that tell stories and connect with audiences.
+                        </p>
+                        <p class="text-xl text-gray-700 leading-relaxed">
+                            With years of experience in digital design, I bring creativity and strategic thinking 
+                            to every project, ensuring that each design not only looks great but also serves its purpose effectively.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
